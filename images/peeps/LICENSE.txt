@@ -1,0 +1,2 @@
+Illustrations: Open Peeps by Pablo Stanley (https://openpeeps.com), CC0 1.0 Public Domain.
+Composed with the @opeepsfun/open-peeps package.
